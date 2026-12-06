@@ -122,7 +122,7 @@ def get_token():
     """
     取 API token。优先级：
       1. 环境变量 GITHUB_TOKEN / GH_TOKEN（GitHub Actions 里自带）
-      2. gh CLI 已认证的 token（本机 gh 已登录 kennyxk，scope 含 repo）
+      2. gh CLI 已认证的 token（本地 `gh auth login` 过的账号，scope 需含 repo）
     """
     for env in ("GITHUB_TOKEN", "GH_TOKEN"):
         tok = os.environ.get(env)
