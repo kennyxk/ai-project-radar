@@ -1,0 +1,46 @@
+name: Refresh AI Project Radar
+
+# 每日刷新榜单：跑采集脚本 → 重新生成 README → 自动提交
+on:
+  schedule:
+    # GitHub Actions 用 UTC。北京时间 09:05 ≈ UTC 01:05
+    - cron: "5 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write   # 需要自动提交 README + data
+
+concurrency:
+  group: radar-refresh
+  cancel-in-progress: true
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      # 采集数据（脚本优先读 GITHUB_TOKEN，无需 gh CLI）
+      - name: Collect AI projects
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 scripts/ai_radar.py --out data/ai-projects.json --no-md
+          python3 scripts/build_readme.py --data data/ai-projects.json --out README.md
+
+      - name: Commit updates
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add README.md data/ai-projects.json
+          # 有变化才提交
+          if git diff --staged --quiet; then
+            echo "无变化，跳过提交"
+            exit 0
+          fi
+          git commit -m "chore: refresh radar $(date -u +%Y-%m-%d)"
+          git push
