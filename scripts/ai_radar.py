@@ -29,6 +29,7 @@ import argparse
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 import time
@@ -123,16 +124,43 @@ def get_token():
     取 API token。优先级：
       1. 环境变量 GITHUB_TOKEN / GH_TOKEN（GitHub Actions 里自带）
       2. gh CLI 已认证的 token（本地 `gh auth login` 过的账号，scope 需含 repo）
+
+    ⚠️ launchd 陷阱（2026-12-06 踩到）：
+       launchd 的默认 PATH = /usr/bin:/bin:/usr/sbin:/sbin，**不含 /opt/homebrew/bin**，
+       直接 subprocess 调 "gh" 会抛 FileNotFoundError。
+       → 这里用 shutil.which + 已知绝对路径逐个试。
     """
     for env in ("GITHUB_TOKEN", "GH_TOKEN"):
         tok = os.environ.get(env)
         if tok:
             return tok.strip()
-    p = subprocess.run(["gh", "auth", "token"], capture_output=True, text=True)
-    tok = p.stdout.strip()
-    if not tok:
-        sys.exit("❌ 取不到 API token：请设 GITHUB_TOKEN 环境变量，或先 `gh auth login`")
-    return tok
+
+    # 依次尝试：PATH 里的 gh → Homebrew → 常见安装位置
+    candidates = []
+    which = shutil.which("gh")
+    if which:
+        candidates.append(which)
+    candidates += [
+        "/opt/homebrew/bin/gh",
+        "/usr/local/bin/gh",
+        os.path.expanduser("~/.local/bin/gh"),
+    ]
+    for exe in candidates:
+        if not exe or not os.path.isfile(exe):
+            continue
+        try:
+            p = subprocess.run([exe, "auth", "token"], capture_output=True, text=True)
+            tok = p.stdout.strip()
+            if tok:
+                return tok
+        except Exception:
+            continue
+
+    sys.exit(
+        "❌ 取不到 API token：launchd 环境下 gh 可能不在 PATH。\n"
+        "   排查：1) `which gh` 看路径  2) 给 launchd plist 加 EnvironmentVariables/PATH\n"
+        "   或直接设 GITHUB_TOKEN 环境变量。"
+    )
 
 
 TOKEN = None  # 延迟初始化
@@ -481,6 +509,7 @@ def main():
     global TOKEN
     ap = argparse.ArgumentParser()
     ap.add_argument("--json-only", action="store_true", help="只输出 JSON")
+    ap.add_argument("--no-md", action="store_true", help="不生成 Markdown（只要 JSON 时用）")
     ap.add_argument("--cats", nargs="*", help="只跑指定分类")
     ap.add_argument("--out", default="/tmp/ai_radar.json", help="JSON 输出路径")
     args = ap.parse_args()
@@ -580,7 +609,7 @@ def main():
         json.dump(data, f, ensure_ascii=False, indent=2)
     print(f"💾 JSON → {args.out}", file=sys.stderr)
 
-    if not args.json_only:
+    if not args.json_only and not args.no_md:
         md = render_markdown(data)
         md_path = args.out.replace(".json", ".md")
         with open(md_path, "w", encoding="utf-8") as f:
