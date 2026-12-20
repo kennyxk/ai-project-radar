@@ -4,7 +4,7 @@
 
 覆盖范围：Agent 框架 · Harness / 编码代理 · 模型基座 · 推理训练基础设施 · RAG 检索记忆 · 评测可观测
 
-> 🕐 最近更新：**2026-12-19 06:07:33 UTC** · 本次采集 **293** 个 AI 项目
+> 🕐 最近更新：**2026-12-20 06:11:11 UTC** · 本次采集 **292** 个 AI 项目
 > 🤖 由 [OpenClaw](https://github.com/openclaw/openclaw) 自动生成，每日刷新
 
 ---
@@ -15,16 +15,16 @@
 
 | # | 项目 | 分类 | Star | 速度/日 | 说明 |
 |---|------|------|-----:|---------|------|
-| 1 | [stablyai/orca](https://github.com/stablyai/orca) | 🧰 Harness / 编码代理 | 194,963 | **2749** | Orca lets you run a fleet of bots with your own subscription (e.g. Cla |
-| 2 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 🧰 Harness / 编码代理 | 274,341 | **561** | The agent that grows with you |
-| 3 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | 🧠 模型 / 基座 | 95,631 | **423** | Open-source real-time global intelligence dashboard, REST API, and MCP |
-| 4 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 🤖 Agent 框架 | 31,342 | **7835.5** | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voi |
-| 5 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 🤖 Agent 框架 | 32,488 | **2030.5** | A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent al |
-| 6 | [saadkamal/opensky](https://github.com/saadkamal/opensky) | 🤖 Agent 框架 | 5,808 | **1452.0** | The best open-source alternative to OpenAI Skydive for macOS, Windows  |
-| 7 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 🧰 Harness / 编码代理 | 64,075 | **1186.57** | dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 |
-| 8 | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 🤖 Agent 框架 | 99,738 | **1173.39** | Our Free Model (OFM) 本地 AI 模型网关：接入 DeepSeek、Kimi、GLM、Qwen 等免费与自有账号渠道，提 |
-| 9 | [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | ⚙️ 推理 / 训练基础设施 | 7,992 | **999.0** | Your own uncensored AI on your computer or phone. One command checks y |
-| 10 | [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) | ⚙️ 推理 / 训练基础设施 | 4,984 | **623.0** | ACE Music V1 Flash: text to whole songs on your own computer, streamed |
+| 1 | [stablyai/orca](https://github.com/stablyai/orca) | 🧰 Harness / 编码代理 | 197,218 | **2737** | Orca lets you run a fleet of bots with your own subscription (e.g. Cla |
+| 2 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 🧰 Harness / 编码代理 | 216,775 | **953** | Makes your AI agent think like the laziest senior dev in the room. The |
+| 3 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 🧰 Harness / 编码代理 | 274,651 | **563** | The agent that grows with you |
+| 4 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | 🧠 模型 / 基座 | 95,779 | **366** | Open-source real-time global intelligence dashboard, REST API, and MCP |
+| 5 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 🤖 Agent 框架 | 34,356 | **6871.2** | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voi |
+| 6 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 🤖 Agent 框架 | 33,348 | **1961.65** | A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent al |
+| 7 | [saadkamal/opensky](https://github.com/saadkamal/opensky) | 🤖 Agent 框架 | 6,283 | **1256.6** | The best open-source alternative to OpenAI Skydive for macOS, Windows  |
+| 8 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 🧰 Harness / 编码代理 | 66,011 | **1200.2** | dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 |
+| 9 | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 🤖 Agent 框架 | 100,054 | **1163.42** | 无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网 |
+| 10 | [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | ⚙️ 推理 / 训练基础设施 | 8,163 | **907.0** | Your own uncensored AI on your computer or phone. One command checks y |
 
 ---
 
@@ -34,16 +34,16 @@
 
 | # | 项目 | 分类 | Star | 创建日 | 速度/日 | 说明 |
 |---|------|------|-----:|--------|--------:|------|
-| 1 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 🤖 Agent 框架 | 32,488 | 2026-12-02 | 2030.5 | A 1.2 MB pure-Rust 3D modeling engine for AI agents, an inde |
-| 2 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 🤖 Agent 框架 | 31,342 | 2026-12-15 | 7835.5 | The #1 open-source alternative to OpenAI Skydive. Talk, it c |
-| 3 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | 🧠 模型 / 基座 | 8,932 | 2026-11-25 | 388.3 | Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self- |
-| 4 | [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | ⚙️ 推理 / 训练基础设施 | 7,992 | 2026-12-10 | 999.0 | Your own uncensored AI on your computer or phone. One comman |
-| 5 | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | 🧰 Harness / 编码代理 | 7,901 | 2026-11-21 | 292.6 | Find what's slow, test a fix in a private copy and prove the |
-| 6 | [nexu-io/opengame](https://github.com/nexu-io/opengame) | 🧰 Harness / 编码代理 | 7,217 | 2026-11-25 | 313.8 | The Super Game Agent — ship your first $100K game with AI. U |
-| 7 | [INK-Q/agy-fast](https://github.com/INK-Q/agy-fast) | 🧰 Harness / 编码代理 | 5,964 | 2026-11-19 | 198.8 | Non-invasive MCP accelerator plugin for Google Antigravity ( |
-| 8 | [saadkamal/opensky](https://github.com/saadkamal/opensky) | 🤖 Agent 框架 | 5,808 | 2026-12-14 | 1452.0 | The best open-source alternative to OpenAI Skydive for macOS |
-| 9 | [PopostAI/popost](https://github.com/PopostAI/popost) | 🧰 Harness / 编码代理 | 5,102 | 2026-11-19 | 175.9 | Remake viral videos and image posts with AI agents. Turn lin |
-| 10 | [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) | ⚙️ 推理 / 训练基础设施 | 4,984 | 2026-12-11 | 623.0 | ACE Music V1 Flash: text to whole songs on your own computer |
+| 1 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 🤖 Agent 框架 | 34,356 | 2026-12-15 | 6871.2 | The #1 open-source alternative to OpenAI Skydive. Talk, it c |
+| 2 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 🤖 Agent 框架 | 33,348 | 2026-12-02 | 1961.6 | A 1.2 MB pure-Rust 3D modeling engine for AI agents, an inde |
+| 3 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | 🧠 模型 / 基座 | 9,057 | 2026-11-25 | 377.4 | Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self- |
+| 4 | [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | ⚙️ 推理 / 训练基础设施 | 8,163 | 2026-12-10 | 907.0 | Your own uncensored AI on your computer or phone. One comman |
+| 5 | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | 🧰 Harness / 编码代理 | 7,971 | 2026-11-21 | 284.7 | Find what's slow, test a fix in a private copy and prove the |
+| 6 | [nexu-io/opengame](https://github.com/nexu-io/opengame) | 🧰 Harness / 编码代理 | 7,284 | 2026-11-25 | 303.5 | The Super Game Agent — ship your first $100K game with AI. U |
+| 7 | [saadkamal/opensky](https://github.com/saadkamal/opensky) | 🤖 Agent 框架 | 6,283 | 2026-12-14 | 1256.6 | The best open-source alternative to OpenAI Skydive for macOS |
+| 8 | [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) | ⚙️ 推理 / 训练基础设施 | 5,826 | 2026-12-11 | 647.3 | ACE Music V1 Flash: text to whole songs on your own computer |
+| 9 | [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy) | 🧰 Harness / 编码代理 | 4,288 | 2026-11-22 | 158.8 | Open-source, AI-native screen recorder. Record your screen a |
+| 10 | [doorlessai/explainer-video](https://github.com/doorlessai/explainer-video) | 🧰 Harness / 编码代理 | 4,023 | 2026-12-06 | 309.5 | Recreate the visual styles of 100+ viral YouTube 3D & animat |
 
 ---
 
@@ -53,79 +53,79 @@
 
 | 项目 | Star | 语言 | 说明 |
 |------|-----:|------|------|
-| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 297,319 | TypeScript | DeepSeek Harness: Everything is a Plugin. |
-| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 221,771 | TypeScript | Firecrawl is the knowledge infrastructure to make your agents smarter. It c |
-| [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | 150,934 | Python | The agent engineering platform. |
-| [browser-use/browser-use](https://github.com/browser-use/browser-use) | 123,867 | Python | Stealth browser infrastructure for AI agents. 90.5% through bot walls on St |
-| [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | 110,069 | TypeScript | An open-source AI agent that brings the power of Gemini directly into your  |
-| [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 99,738 | JavaScript | Our Free Model (OFM) 本地 AI 模型网关：接入 DeepSeek、Kimi、GLM、Qwen 等免费与自有账号渠道，提供 DSH |
-| [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai) | 89,168 | Python | Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API  |
-| [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) | 85,541 | Python | AI turns documents or topics into real, native PowerPoint decks—with native |
+| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 297,686 | TypeScript | DeepSeek Harness: Everything is a Plugin. |
+| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 222,063 | TypeScript | Firecrawl is the knowledge infrastructure to make your agents smarter. It c |
+| [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | 150,972 | Python | The agent engineering platform. |
+| [browser-use/browser-use](https://github.com/browser-use/browser-use) | 123,938 | Python | Stealth browser infrastructure for AI agents. 90.5% through bot walls on St |
+| [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | 110,110 | TypeScript | An open-source AI agent that brings the power of Gemini directly into your  |
+| [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 100,054 | JavaScript | 无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + A |
+| [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai) | 89,200 | Python | Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API  |
+| [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) | 85,694 | Python | AI turns documents or topics into real, native PowerPoint decks—with native |
 
 ### 🧰 Harness / 编码代理
 
 | 项目 | Star | 语言 | 说明 |
 |------|-----:|------|------|
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 324,778 | JavaScript | The agent harness performance optimization system. Skills, instincts, memor |
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 274,341 | Python | The agent that grows with you |
-| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 216,161 | JavaScript | Makes your AI agent think like the laziest senior dev in the room. The best |
-| [stablyai/orca](https://github.com/stablyai/orca) | 194,963 | TypeScript | Orca lets you run a fleet of bots with your own subscription (e.g. Claude C |
-| [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | 188,610 | Python | AutoGPT gives you a team of AI experts for research, content, sales, and op |
-| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 165,429 | Python | An AI skill that provides design intelligence for building professional UI/ |
-| [langgenius/dify](https://github.com/langgenius/dify) | 163,311 | Python | Build Agentic workflows, RAG pipelines, with rich AI model and tool support |
-| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 162,528 | Python | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a qu |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 325,257 | JavaScript | The agent harness performance optimization system. Skills, instincts, memor |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 274,651 | Python | The agent that grows with you |
+| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 216,775 | JavaScript | Makes your AI agent think like the laziest senior dev in the room. The best |
+| [stablyai/orca](https://github.com/stablyai/orca) | 197,218 | TypeScript | Orca lets you run a fleet of bots with your own subscription (e.g. Claude C |
+| [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | 188,628 | Python | AutoGPT gives you a team of AI experts for research, content, sales, and op |
+| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 165,774 | Python | An AI skill that provides design intelligence for building professional UI/ |
+| [langgenius/dify](https://github.com/langgenius/dify) | 163,366 | Python | Build Agentic workflows, RAG pipelines, with rich AI model and tool support |
+| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 162,909 | Python | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a qu |
 
 ### 🧠 模型 / 基座
 
 | 项目 | Star | 语言 | 说明 |
 |------|-----:|------|------|
-| [ollama/ollama](https://github.com/ollama/ollama) | 190,667 | Go | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwe |
-| [huggingface/transformers](https://github.com/huggingface/transformers) | 169,990 | Python | 🤗 Transformers: the model-definition framework for state-of-the-art machine |
-| [langflow-ai/langflow](https://github.com/langflow-ai/langflow) | 157,382 | Python | Langflow is a powerful tool for building and deploying AI-powered agents an |
-| [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 149,731 | Python | 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or |
-| [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | 126,714 | TypeScript | TradingAgents: Towards Agentic Finance Research |
-| [rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) | 110,183 | Jupyter Notebook | Implement a ChatGPT-like LLM in PyTorch from scratch, step by step |
-| [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 95,855 | TypeScript | 🙌 OpenHands: AI-Driven Development |
-| [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | 95,631 | TypeScript | Open-source real-time global intelligence dashboard, REST API, and MCP serv |
+| [ollama/ollama](https://github.com/ollama/ollama) | 190,794 | Go | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwe |
+| [huggingface/transformers](https://github.com/huggingface/transformers) | 170,037 | Python | 🤗 Transformers: the model-definition framework for state-of-the-art machine |
+| [langflow-ai/langflow](https://github.com/langflow-ai/langflow) | 157,393 | Python | Langflow is a powerful tool for building and deploying AI-powered agents an |
+| [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 149,901 | Python | 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or |
+| [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | 126,819 | TypeScript | TradingAgents: Towards Agentic Finance Research |
+| [rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) | 110,227 | Jupyter Notebook | Implement a ChatGPT-like LLM in PyTorch from scratch, step by step |
+| [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 95,912 | TypeScript | 🙌 OpenHands: AI-Driven Development |
+| [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | 95,779 | TypeScript | Open-source real-time global intelligence dashboard, REST API, and MCP serv |
 
 ### ⚙️ 推理 / 训练基础设施
 
 | 项目 | Star | 语言 | 说明 |
 |------|-----:|------|------|
-| [vllm-project/vllm](https://github.com/vllm-project/vllm) | 99,123 | Python | A high-throughput and memory-efficient inference and serving engine for LLM |
-| [unslothai/unsloth](https://github.com/unslothai/unsloth) | 84,650 | Python | Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, |
-| [nomic-ai/gpt4all](https://github.com/nomic-ai/gpt4all) | 77,329 | C++ | GPT4All: Run Local LLMs on Any Device. Open-source and available for commer |
-| [hiyouga/LlamaFactory](https://github.com/hiyouga/LlamaFactory) | 76,617 | Python | Unified Efficient Fine-Tuning of 100+ LLMs & VLMs (ACL 2024) |
-| [BerriAI/litellm](https://github.com/BerriAI/litellm) | 65,301 | Python | The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM AP |
-| [run-llama/llama_index](https://github.com/run-llama/llama_index) | 53,297 | Python | LlamaIndex is the document processing platform for AI |
-| [apache/airflow](https://github.com/apache/airflow) | 47,985 | Python | Apache Airflow - A platform to programmatically author, schedule, and monit |
-| [ray-project/ray](https://github.com/ray-project/ray) | 44,560 | Python | Ray is an AI compute engine. Ray consists of a core distributed runtime and |
+| [vllm-project/vllm](https://github.com/vllm-project/vllm) | 99,165 | Python | A high-throughput and memory-efficient inference and serving engine for LLM |
+| [unslothai/unsloth](https://github.com/unslothai/unsloth) | 84,732 | Python | Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, |
+| [nomic-ai/gpt4all](https://github.com/nomic-ai/gpt4all) | 77,335 | C++ | GPT4All: Run Local LLMs on Any Device. Open-source and available for commer |
+| [hiyouga/LlamaFactory](https://github.com/hiyouga/LlamaFactory) | 76,628 | Python | Unified Efficient Fine-Tuning of 100+ LLMs & VLMs (ACL 2024) |
+| [BerriAI/litellm](https://github.com/BerriAI/litellm) | 65,354 | Python | The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM AP |
+| [run-llama/llama_index](https://github.com/run-llama/llama_index) | 53,308 | Python | LlamaIndex is the document processing platform for AI |
+| [apache/airflow](https://github.com/apache/airflow) | 47,992 | Python | Apache Airflow - A platform to programmatically author, schedule, and monit |
+| [ray-project/ray](https://github.com/ray-project/ray) | 44,563 | Python | Ray is an AI compute engine. Ray consists of a core distributed runtime and |
 
 ### 🔍 RAG / 检索 / 记忆
 
 | 项目 | Star | 语言 | 说明 |
 |------|-----:|------|------|
-| [open-webui/open-webui](https://github.com/open-webui/open-webui) | 161,466 | Svelte | User-friendly AI Interface (Supports Ollama, OpenAI API, ...) |
-| [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | 148,528 | Python | 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source. |
-| [microsoft/generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners) | 125,648 | Jupyter Notebook | 21 Lessons, Get Started Building with Generative AI |
-| [supabase/supabase](https://github.com/supabase/supabase) | 116,163 | TypeScript | The Postgres development platform. Supabase gives you a dedicated Postgres  |
-| [PaddlePaddle/PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) | 94,673 | Python | Turn any PDF or image document into structured data for your AI. A powerful |
-| [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) | 90,204 | Python | 📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程 |
-| [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch) | 60,255 | Rust | A lightning-fast search engine API bringing AI-powered hybrid search to you |
-| [pathwaycom/serviette](https://github.com/pathwaycom/serviette) | 58,574 | Python | A no-code RAG server that keeps answers in sync with your documents. Works  |
+| [open-webui/open-webui](https://github.com/open-webui/open-webui) | 161,552 | Svelte | User-friendly AI Interface (Supports Ollama, OpenAI API, ...) |
+| [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | 148,606 | Python | 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source. |
+| [microsoft/generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners) | 125,684 | Jupyter Notebook | 21 Lessons, Get Started Building with Generative AI |
+| [supabase/supabase](https://github.com/supabase/supabase) | 116,209 | TypeScript | The Postgres development platform. Supabase gives you a dedicated Postgres  |
+| [PaddlePaddle/PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) | 94,708 | Python | Turn any PDF or image document into structured data for your AI. A powerful |
+| [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) | 90,238 | Python | 📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程 |
+| [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch) | 60,265 | Rust | A lightning-fast search engine API bringing AI-powered hybrid search to you |
+| [pathwaycom/serviette](https://github.com/pathwaycom/serviette) | 58,569 | Python | A no-code RAG server that keeps answers in sync with your documents. Works  |
 
 ### 📊 评测 / 可观测
 
 | 项目 | Star | 语言 | 说明 |
 |------|-----:|------|------|
-| [f/prompts.chat](https://github.com/f/prompts.chat) | 180,338 | MDX | f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from t |
-| [netdata/netdata](https://github.com/netdata/netdata) | 81,945 | Go | Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Inf |
-| [elder-plinius/CL4R1T4S](https://github.com/elder-plinius/CL4R1T4S) | 54,129 | - | LEAKED SYSTEM PROMPTS FOR CHATGPT, CLAUDE, GEMINI, GROK, PERPLEXITY, CURSOR |
-| [ifixai-ai/iFixAi](https://github.com/ifixai-ai/iFixAi) | 47,472 | Python | Independent Auditing of AI Agents. Run by human or the agent itself, to ans |
-| [linshenkx/prompt-optimizer](https://github.com/linshenkx/prompt-optimizer) | 43,838 | TypeScript | An AI prompt optimizer for writing better prompts and getting better AI res |
-| [github/awesome-copilot](https://github.com/github/awesome-copilot) | 42,261 | JavaScript | Community-contributed instructions, agents, skills, and configurations to h |
-| [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2) | 36,766 | JavaScript | Prompt as Code \| GPT Image 2 / 2.5 提示词与案例库，530+ 个案例、20+ 套工业级模板与可复用 Skills， |
-| [SigNoz/signoz](https://github.com/SigNoz/signoz) | 32,859 | TypeScript | SigNoz is an open-source, OpenTelemetry-native observability platform for y |
+| [f/prompts.chat](https://github.com/f/prompts.chat) | 180,394 | MDX | f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from t |
+| [netdata/netdata](https://github.com/netdata/netdata) | 81,959 | Go | Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Inf |
+| [elder-plinius/CL4R1T4S](https://github.com/elder-plinius/CL4R1T4S) | 54,138 | - | LEAKED SYSTEM PROMPTS FOR CHATGPT, CLAUDE, GEMINI, GROK, PERPLEXITY, CURSOR |
+| [ifixai-ai/iFixAi](https://github.com/ifixai-ai/iFixAi) | 47,463 | Python | Independent Auditing of AI Agents. Run by human or the agent itself, to ans |
+| [linshenkx/prompt-optimizer](https://github.com/linshenkx/prompt-optimizer) | 43,871 | TypeScript | An AI prompt optimizer for writing better prompts and getting better AI res |
+| [github/awesome-copilot](https://github.com/github/awesome-copilot) | 42,282 | JavaScript | Community-contributed instructions, agents, skills, and configurations to h |
+| [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2) | 36,782 | JavaScript | Prompt as Code \| GPT Image 2 / 2.5 提示词与案例库，530+ 个案例、20+ 套工业级模板与可复用 Skills， |
+| [SigNoz/signoz](https://github.com/SigNoz/signoz) | 32,870 | TypeScript | SigNoz is an open-source, OpenTelemetry-native observability platform for y |
 
 ---
 
